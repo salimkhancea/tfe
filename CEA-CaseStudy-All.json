@@ -1,3 +1,131 @@
+{
+  "title": "Change Et Al. Case Studies",
+  "intro": "Explore how we help organizations improve performance, develop leaders, and deliver complex change.",
+  "labels": {
+    "back": "Back to case studies",
+    "read": "Read case study",
+    "challenge": "The challenge",
+    "approach": "Our approach",
+    "outcomes": "Outcomes",
+    "loading": "Loading case studies…",
+    "error": "The case studies could not be loaded. Please try again later.",
+    "imagePending": "Image coming soon",
+    "context": "Client context",
+    "implementation": "What we did"
+  },
+  "caseStudies": [
+    {
+      "id": "leadership-blueprint-training",
+      "category": "Leadership Development",
+      "title": "Leadership Blueprint Training",
+      "client": "Global marketing communications agency, APAC",
+      "duration": "6–9 months",
+      "summary": "A multilingual rollout brought a global leadership program to more than 150 managers across APAC.",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/d8771f31-5061-4942-aef6-57c0a7657094/CEA-CS-001.webp",
+      "imageAlt": "Managers in a leadership development workshop",
+      "challenge": "The agency wanted to strengthen people management consistently across APAC while respecting local languages and workplace practices.",
+      "approach": "Change Et Al. adapted the global facilitator materials for local discussion, delivered virtual and in-person workshops in English, Japanese and Mandarin, and scheduled cohorts across time zones in the second half of 2023.",
+      "outcomes": [
+        "The rollout reached more than 150 managers and recorded an approval rating above 95%. The case also reports stronger managerial confidence and cross-market collaboration."
+      ],
+      "sourcePage": 2,
+      "context": "The agency needed a program that could be delivered repeatedly across its APAC markets. People managers had to work from a common leadership framework, while facilitators needed room to discuss situations relevant to their participants.",
+      "implementation": [
+        "Used the global decks, facilitator notes and reference recordings as the basis for delivery, then adapted case discussions to local contexts.",
+        "Planned workshops with client stakeholders around business schedules and time zones. Delivered virtual and in-person sessions in English, Japanese and Mandarin.",
+        "Built a regional facilitation model that the client could use across multiple cohorts."
+      ]
+    },
+    {
+      "id": "leadership-team-alignment",
+      "category": "Organization and Leadership",
+      "title": "Leadership Team Alignment",
+      "client": "Global gaming technology company",
+      "duration": "6–9 months",
+      "summary": "A gaming technology company clarified decision rights and redesigned how its studio, marketing and technology teams worked together.",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/d8771f31-5061-4942-aef6-57c0a7657094/CEA-CS-002.webp",
+      "imageAlt": "Leadership team discussing a cross-functional project",
+      "challenge": "The CEO and functional leaders faced divergent priorities, overlapping responsibilities and unclear accountability for cross-functional decisions.",
+      "approach": "Change Et Al. facilitated structured two-hour leadership sessions, mapped workflows such as product-to-market, and co-designed clearer interfaces, decision forums, escalation paths and weekly stand-ups.",
+      "outcomes": [
+        "All roles in scope were covered by the resulting RACI alignment. The case reports fewer overlaps and conflicts and stronger collaboration across studios."
+      ],
+      "sourcePage": 3,
+      "context": "The company’s development studios depended on coordination between leaders whose teams worked at different speeds, from creative development to marketing and technology enablement. Capable individual leaders still encountered friction at the points where their work intersected.",
+      "implementation": [
+        "Used a team dynamics and collaboration diagnostic to surface competing priorities, gaps in communication and unclear decision ownership.",
+        "Mapped Product-to-Market, Studio Operations to Marketing, and Technology Enablement workflows with the teams doing the work.",
+        "Clarified responsibility and accountability through a RACI matrix. Set up decision forums, escalation paths and weekly stand-ups to maintain alignment."
+      ]
+    },
+    {
+      "id": "end-to-end-process-design",
+      "category": "Process Design",
+      "title": "End-to-End Process Design",
+      "client": "Global sustainability organization",
+      "duration": "12 months",
+      "summary": "A sustainability organization designed a simpler way to screen, evaluate and approve projects aimed at reducing plastic waste.",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/d8771f31-5061-4942-aef6-57c0a7657094/CEA-CS-003.webp",
+      "imageAlt": "Sustainability project team reviewing a process map",
+      "challenge": "The organization needed a consistent way to evaluate projects for impact, feasibility, scalability and fit with its mission, while avoiding extra layers of approval.",
+      "approach": "Change Et Al. assessed the existing workflow and stakeholder needs, then designed a process covering screening, feasibility, risk assessment and approval. The design defined decision rights, tools, templates, KPIs and a rollout roadmap.",
+      "outcomes": [
+        "The engagement produced a structured project selection and approval process with a supporting toolkit. The case reports deliverables rather than quantified post-rollout performance."
+      ],
+      "sourcePage": 4,
+      "context": "The organization supported waste management projects across geographies. A project could fit the mission and still need further scrutiny on feasibility, regional relevance or potential to scale. Existing practices and decision delays made a shared evaluation process important.",
+      "implementation": [
+        "Mapped the existing process, gathered stakeholder input, and identified gaps before designing the future workflow.",
+        "Defined what had to be assessed at screening, evaluation and approval, with an approval matrix to clarify who could make each decision.",
+        "Developed a toolkit covering roles, templates, standard procedures and performance measures. The design also specified data capture, dashboard views and an implementation roadmap."
+      ]
+    },
+    {
+      "id": "cost-per-transaction-analysis",
+      "category": "Banking and Cost Analytics",
+      "title": "Cost per Transaction Analysis",
+      "client": "Bank across multiple business units",
+      "duration": "18 months",
+      "summary": "A bank gained a clearer view of what it cost to acquire and serve customers across business units.",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/d8771f31-5061-4942-aef6-57c0a7657094/CEA-CS-004.webp",
+      "imageAlt": "Banking analysts reviewing transaction cost data",
+      "challenge": "The bank wanted to see the full cost of transactions across retail, corporate, consumer, investment banking and credit cards. Shared functions and fragmented data made costs difficult to assign consistently.",
+      "approach": "Change Et Al. adapted activity-based costing to banking. The team combined time studies, cost pools and transaction data and designed allocation rules for functions such as IT, HR, Finance and Audit. It incorporated acquisition, servicing and risk costs into the analysis.",
+      "outcomes": [
+        "The resulting cost-per-transaction and profitability views gave business units a basis for comparing products and customers and identifying areas for deeper investigation."
+      ],
+      "sourcePage": 5,
+      "context": "The project followed costs from customer acquisition through onboarding and ongoing service. A consistent model had to handle activities that differed across business units while accounting for shared costs such as technology and office space.",
+      "implementation": [
+        "Collected employee time, activity volumes, revenue, geography and detailed cost-pool information.",
+        "Designed a waterfall allocation method for shared functions and incorporated sales, risk and back-office costs into the customer acquisition view.",
+        "Combined transaction and service costs with profitability views, including a whale curve for each business unit, to help teams investigate how results varied by product or customer."
+      ]
+    },
+    {
+      "id": "deploying-lean-culture",
+      "category": "Lean Manufacturing",
+      "title": "Deploying Lean Culture",
+      "client": "Precision aerospace manufacturing plant",
+      "duration": "6 months",
+      "summary": "A precision aerospace plant cut lead time by 70% and improved productivity by 50%.",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/d8771f31-5061-4942-aef6-57c0a7657094/CEA-CS-005.webp",
+      "imageAlt": "Precision aerospace manufacturing floor",
+      "challenge": "The facility handled low-volume, high-variety work, frequent setups and shared resources while meeting demanding quality and precision requirements.",
+      "approach": "Change Et Al. combined value stream mapping, lean layout and resource planning, visual work-order management, error proofing, and workforce training. Shop-floor meetings helped teams track progress and take ownership of improvements.",
+      "outcomes": [
+        "The case reports a 70% reduction in lead time and a 50% improvement in overall productivity, alongside fewer operational disruptions."
+      ],
+      "sourcePage": 6,
+      "context": "The plant needed to deliver precision components reliably despite frequent setups, shared equipment and constrained factory space. The work covered the flow of orders and materials from intake to final delivery as well as how teams improved it day to day.",
+      "implementation": [
+        "Mapped the value stream and used the findings to prioritize layout, resource and flow improvements.",
+        "Combined Lean training and focused Kaizen events with shop-floor meetings to discuss milestones and resolve issues.",
+        "Used visual work-order controls and error proofing to improve visibility and prevent defects. Supplier performance and qualification were also addressed."
+      ]
+    },
+    {
+      "id": "culture-transformation",
       "category": "Change Management",
       "title": "Culture Transformation",
       "client": "Leading bank",
