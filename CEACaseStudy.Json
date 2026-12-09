@@ -1,0 +1,176 @@
+{
+  "title": "Change Et Al. Case Studies",
+  "intro": "Explore how we help organizations improve performance, develop leaders, and deliver complex change.",
+  "labels": {
+    "back": "Back to case studies",
+    "read": "Read case study",
+    "challenge": "The challenge",
+    "approach": "Our approach",
+    "outcomes": "Outcomes",
+    "loading": "Loading case studies…",
+    "error": "The case studies could not be loaded. Please try again later.",
+    "imagePending": "Image coming soon"
+  },
+  "caseStudies": [
+    {
+      "id": "leadership-blueprint-training",
+      "category": "Leadership Development",
+      "title": "Leadership Blueprint Training",
+      "client": "Global marketing communications agency, APAC",
+      "duration": "6–9 months",
+      "summary": "A multilingual rollout brought a global leadership program to more than 150 managers across APAC.",
+      "imageUrl": "",
+      "imageAlt": "Managers in a leadership development workshop",
+      "challenge": "The agency wanted to strengthen people management consistently across APAC while respecting local languages and workplace practices.",
+      "approach": "Change Et Al. adapted the global facilitator materials for local discussion, delivered virtual and in-person workshops in English, Japanese and Mandarin, and scheduled cohorts across time zones in the second half of 2023.",
+      "outcomes": [
+        "The rollout reached more than 150 managers and recorded an approval rating above 95%. The case also reports stronger managerial confidence and cross-market collaboration."
+      ],
+      "sourcePage": 2
+    },
+    {
+      "id": "leadership-team-alignment",
+      "category": "Organization and Leadership",
+      "title": "Leadership Team Alignment",
+      "client": "Global gaming technology company",
+      "duration": "6–9 months",
+      "summary": "A gaming technology company clarified decision rights and redesigned how its studio, marketing and technology teams worked together.",
+      "imageUrl": "",
+      "imageAlt": "Leadership team discussing a cross-functional project",
+      "challenge": "The CEO and functional leaders faced divergent priorities, overlapping responsibilities and unclear accountability for cross-functional decisions.",
+      "approach": "Change Et Al. facilitated structured two-hour leadership sessions, mapped workflows such as product-to-market, and co-designed clearer interfaces, decision forums, escalation paths and weekly stand-ups.",
+      "outcomes": [
+        "All roles in scope were covered by the resulting RACI alignment. The case reports fewer overlaps and conflicts and stronger collaboration across studios."
+      ],
+      "sourcePage": 3
+    },
+    {
+      "id": "end-to-end-process-design",
+      "category": "Process Design",
+      "title": "End-to-End Process Design",
+      "client": "Global sustainability organization",
+      "duration": "12 months",
+      "summary": "A sustainability organization designed a simpler way to screen, evaluate and approve projects aimed at reducing plastic waste.",
+      "imageUrl": "",
+      "imageAlt": "Sustainability project team reviewing a process map",
+      "challenge": "The organization needed a consistent way to evaluate projects for impact, feasibility, scalability and fit with its mission, while avoiding extra layers of approval.",
+      "approach": "Change Et Al. assessed the existing workflow and stakeholder needs, then designed a process covering screening, feasibility, risk assessment and approval. The design defined decision rights, tools, templates, KPIs and a rollout roadmap.",
+      "outcomes": [
+        "The engagement produced a structured project selection and approval process with a supporting toolkit. The case reports deliverables rather than quantified post-rollout performance."
+      ],
+      "sourcePage": 4
+    },
+    {
+      "id": "cost-per-transaction-analysis",
+      "category": "Banking and Cost Analytics",
+      "title": "Cost per Transaction Analysis",
+      "client": "Bank across multiple business units",
+      "duration": "18 months",
+      "summary": "A bank gained a clearer view of what it cost to acquire and serve customers across business units.",
+      "imageUrl": "",
+      "imageAlt": "Banking analysts reviewing transaction cost data",
+      "challenge": "The bank wanted to see the full cost of transactions across retail, corporate, consumer, investment banking and credit cards. Shared functions and fragmented data made costs difficult to assign consistently.",
+      "approach": "Change Et Al. adapted activity-based costing to banking. The team combined time studies, cost pools and transaction data and designed allocation rules for functions such as IT, HR, Finance and Audit. It incorporated acquisition, servicing and risk costs into the analysis.",
+      "outcomes": [
+        "The resulting cost-per-transaction and profitability views gave business units a basis for comparing products and customers and identifying areas for deeper investigation."
+      ],
+      "sourcePage": 5
+    },
+    {
+      "id": "deploying-lean-culture",
+      "category": "Lean Manufacturing",
+      "title": "Deploying Lean Culture",
+      "client": "Precision aerospace manufacturing plant",
+      "duration": "6 months",
+      "summary": "A precision aerospace plant cut lead time by 70% and improved productivity by 50%.",
+      "imageUrl": "",
+      "imageAlt": "Precision aerospace manufacturing floor",
+      "challenge": "The facility handled low-volume, high-variety work, frequent setups and shared resources while meeting demanding quality and precision requirements.",
+      "approach": "Change Et Al. combined value stream mapping, lean layout and resource planning, visual work-order management, error proofing, and workforce training. Shop-floor meetings helped teams track progress and take ownership of improvements.",
+      "outcomes": [
+        "The case reports a 70% reduction in lead time and a 50% improvement in overall productivity, alongside fewer operational disruptions."
+      ],
+      "sourcePage": 6
+    },
+    {
+      "id": "culture-transformation",
+      "category": "Change Management",
+      "title": "Culture Transformation",
+      "client": "Leading bank",
+      "duration": "12 months",
+      "summary": "A bank developed internal Change Activists to lead improvement projects and reinforce new ways of working.",
+      "imageUrl": "",
+      "imageAlt": "Bank team collaborating on an improvement initiative",
+      "challenge": "The bank wanted to strengthen leadership alignment and create a culture in which teams could identify and act on practical improvement opportunities.",
+      "approach": "Change Et Al. aligned leaders, developed internal Change Activists, and supported them in taking on targeted improvement projects. Coaching and practical tools helped teams work through delivery issues and sustain changes.",
+      "outcomes": [
+        "The case reports streamlined processes and a positive cultural shift supported by internal ownership of improvement projects."
+      ],
+      "sourcePage": 7
+    },
+    {
+      "id": "location-and-talent-strategy",
+      "category": "Organization and Talent",
+      "title": "Location and Talent Strategy",
+      "client": "Global sustainability company",
+      "duration": "6 months",
+      "summary": "A global sustainability company evaluated office locations and designed a talent strategy to support growth.",
+      "imageUrl": "",
+      "imageAlt": "Global operations team evaluating potential office locations",
+      "challenge": "The company needed to consider new locations in Europe and the United States as it grew. It also needed to decide which activities to centralize and how to build a reliable talent pipeline.",
+      "approach": "Change Et Al. compared locations using cost, setup and operating factors, modelled organizational scenarios, and developed recommendations for a Project Control Center and distributed teams. The team also addressed talent attraction, retention and early-career development.",
+      "outcomes": [
+        "The engagement produced location, coordination and talent recommendations to guide expansion decisions."
+      ],
+      "sourcePage": 8
+    },
+    {
+      "id": "operational-excellence",
+      "category": "Manufacturing Performance",
+      "title": "Operational Excellence in Manufacturing",
+      "client": "Manufacturing unit",
+      "duration": "12 months",
+      "summary": "A manufacturing unit increased OEE from 50% to 75% and reported direct savings equivalent to 4% of revenue.",
+      "imageUrl": "",
+      "imageAlt": "Manufacturing team monitoring production performance",
+      "challenge": "The business faced profitability pressure from low equipment effectiveness, scrap, inefficient inventory management and rising material costs.",
+      "approach": "Change Et Al. ran five workstreams covering profitability analysis, OEE, scrap, inventory and material cost. The work combined activity-based costing, value stream mapping, root-cause analysis, supplier evaluation and workforce engagement.",
+      "outcomes": [
+        "The case reports OEE rising from 50% to 75%, a 50% productivity improvement and direct savings equivalent to 4% of total revenue."
+      ],
+      "sourcePage": 9
+    },
+    {
+      "id": "workday-and-shared-services",
+      "category": "HR Transformation",
+      "title": "Workday and HR Shared Services",
+      "client": "Oil and gas company, Germany",
+      "duration": "12 months",
+      "summary": "A phased Workday rollout and HR centralization reduced operational costs by 30%.",
+      "imageUrl": "",
+      "imageAlt": "HR team reviewing a shared services rollout",
+      "challenge": "The company wanted to simplify fragmented HR operations, improve employee self-service and build a model that could support global expansion.",
+      "approach": "Change Et Al. assessed HR processes, aligned leadership on the operating model, supported a phased Workday deployment, and centralized payroll, recruitment and HR support. Employee engagement and hands-on training supported adoption.",
+      "outcomes": [
+        "The case reports a 30% reduction in operational costs, faster decision-making and more standardized HR workflows."
+      ],
+      "sourcePage": 10
+    },
+    {
+      "id": "digital-transformation-in-banking",
+      "category": "Digital Transformation",
+      "title": "Digital Transformation in Banking",
+      "client": "Bank",
+      "duration": "9 months",
+      "summary": "A bank prioritized 20 opportunities for digitization and equipped teams to carry the roadmap forward.",
+      "imageUrl": "",
+      "imageAlt": "Banking team planning a digital roadmap",
+      "challenge": "The bank wanted to coordinate its digital initiatives, improve customer and employee interactions, and prepare teams for new ways of working.",
+      "approach": "Change Et Al. helped align stakeholders around a digital roadmap, prioritized 20 opportunities, and trained teams in agile and digitization practices. The Change Activist Program used the 4A framework and provided six months of coaching and mentoring.",
+      "outcomes": [
+        "The bank established a prioritized roadmap and a network of trained Change Activists. The case describes initiatives launched without quantifying post-implementation financial results."
+      ],
+      "sourcePage": 11
+    }
+  ]
+}
